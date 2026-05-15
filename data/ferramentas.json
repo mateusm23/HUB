@@ -1,0 +1,120 @@
+{
+  "ferramentas": [
+    {
+      "id": "portal-obras-imagens",
+      "nome": "Portal de Imagens de Obras",
+      "descricao": "Visualização e gestão de imagens de obras por projeto",
+      "repo": "mateusm23/portal-obras-imagens",
+      "url": "https://mateusm23.github.io/portal-obras-imagens",
+      "categoria": "Imagens",
+      "icone": "🏗️",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "sst-check-pro",
+      "nome": "SST Check Pro",
+      "descricao": "Plataforma de relatórios de segurança do trabalho",
+      "repo": "mateusm23/SST-CHECK-PRO",
+      "url": "https://mateusm23.github.io/SST-CHECK-PRO",
+      "categoria": "Segurança",
+      "icone": "🦺",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "quadro-demandas",
+      "nome": "Quadro de Demandas",
+      "descricao": "Gestão de demandas semanais de obras",
+      "repo": "mateusm23/quadro-demandas",
+      "url": "https://mateusm23.github.io/quadro-demandas",
+      "categoria": "Planejamento",
+      "icone": "📋",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "acompanhamento",
+      "nome": "Acompanhamento de Obras",
+      "descricao": "Gantt e acompanhamento visual de cronogramas",
+      "repo": "mateusm23/ACOMPANHAMENTO",
+      "url": "https://mateusm23.github.io/ACOMPANHAMENTO",
+      "categoria": "Planejamento",
+      "icone": "📊",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "relatorios",
+      "nome": "Gerador de Relatórios",
+      "descricao": "Geração automatizada de relatórios de obra",
+      "repo": "mateusm23/Relatorios",
+      "url": "https://mateusm23.github.io/Relatorios",
+      "categoria": "Relatórios",
+      "icone": "📄",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "ferramentas",
+      "nome": "Ferramentas Gerais",
+      "descricao": "Conjunto de ferramentas utilitárias",
+      "repo": "mateusm23/FERRAMENTAS",
+      "url": "https://mateusm23.github.io/FERRAMENTAS",
+      "categoria": "Outros",
+      "icone": "🔧",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "atualizar-power-bi",
+      "nome": "Atualizar Power BI",
+      "descricao": "Painel para disparar refresh de datasets do Power BI",
+      "repo": "mateusm23/ATUALIZAR_POWER_BI",
+      "url": "https://mateusm23.github.io/ATUALIZAR_POWER_BI",
+      "categoria": "Relatórios",
+      "icone": "⚡",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "extrator",
+      "nome": "Extrator de Dados",
+      "descricao": "Extração e processamento de dados de obras",
+      "repo": "mateusm23/Extrator",
+      "url": "https://mateusm23.github.io/Extrator",
+      "categoria": "Financeiro",
+      "icone": "🔍",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "conciliacao-clinica",
+      "nome": "Conciliação Clínica",
+      "descricao": "Ferramenta de conciliação financeira para clínica",
+      "repo": "mateusm23/conciliacao-clinica",
+      "url": "https://mateusm23.github.io/conciliacao-clinica",
+      "categoria": "Financeiro",
+      "icone": "🏥",
+      "ativo": true,
+      "usuarios": []
+    },
+    {
+      "id": "fotos-power-bi",
+      "nome": "Fotos Power BI",
+      "descricao": "Gestão de fotos integradas ao Power BI",
+      "repo": "mateusm23/Fotos-Power-BI",
+      "url": "https://mateusm23.github.io/Fotos-Power-BI",
+      "categoria": "Imagens",
+      "icone": "📷",
+      "ativo": false,
+      "usuarios": []
+    }
+  ],
+  "usuarios": [],
+  "config": {
+    "hub_nome": "HUB de Ferramentas",
+    "hub_dono": "Mateus Mota",
+    "countapi_namespace": "mateusm23-hub"
+  }
+}
